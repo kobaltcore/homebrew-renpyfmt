@@ -1,25 +1,25 @@
 class Renpyfmt < Formula
   desc "An opinionated source code formatter for Ren'Py script."
   homepage "https://github.com/kobaltcore/renpyfmt"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/kobaltcore/renpyfmt/releases/download/v0.1.0/renpyfmt-aarch64-apple-darwin.tar.xz"
-      sha256 "3f391cbcab5adf2712e3588fd1067f99fc7d54298a5883c10aa1debbe816577f"
+      url "https://github.com/kobaltcore/renpyfmt/releases/download/v0.1.1/renpyfmt-aarch64-apple-darwin.tar.xz"
+      sha256 "0c2b3a0f5eacc67407979a6b6a1eafa7988797dfcea4809617ef1b7349a43d66"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kobaltcore/renpyfmt/releases/download/v0.1.0/renpyfmt-x86_64-apple-darwin.tar.xz"
-      sha256 "16440adc70f6af8f8644be6725cee710db0f58bcc3b7627e1e7b9e5fdba29c35"
+      url "https://github.com/kobaltcore/renpyfmt/releases/download/v0.1.1/renpyfmt-x86_64-apple-darwin.tar.xz"
+      sha256 "6701f81be34ebed08293181c252800c8f6f8da498e2f7a33bd0f46a2790df28f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/kobaltcore/renpyfmt/releases/download/v0.1.0/renpyfmt-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "171db9fe147595698dd790dfdc9d8b389e9bf297855537c533dced11a03c2544"
+      url "https://github.com/kobaltcore/renpyfmt/releases/download/v0.1.1/renpyfmt-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0398ee76319d6a0bd68d2b9533a4933a8ad1ca26c486dd991916931d17cfb361"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/kobaltcore/renpyfmt/releases/download/v0.1.0/renpyfmt-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0e76731c7887b24254952bc13b3dfed2445954e6ee0d2024c4eae71446bd0943"
+      url "https://github.com/kobaltcore/renpyfmt/releases/download/v0.1.1/renpyfmt-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6960ba140e314dd81c32053ac005e1b0071cc0bfff7c76873b2be8b8b386557e"
     end
   end
   license "MIT"
